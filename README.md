@@ -71,6 +71,36 @@ Detailed documentation is available below:
 3. [Software Deployment and Verification](docs/03-software-deployment-and-verification.md)
 4. [Security and Asset Management](docs/04-security-and-asset-management.md)
 
+
+## Evidence
+
+The following evidence supports the implementation and delivery of this project. Screenshots are organised into categories to demonstrate the technical configuration, deployment process, asset management outcomes and project communication.
+
+### 1. Group Policy Configuration
+
+Screenshots demonstrating the creation and configuration of the `SOFTWARE - PARAGO` Group Policy Object, including the software installation settings and deployment scope.
+
+[View Group Policy Evidence](evidence/01-group-policy/)
+
+### 2. Software Deployment and Verification
+
+Screenshots demonstrating the software installation process, including verification through Programs and Features and Windows Services.
+
+[View Software Deployment Evidence](evidence/02-software-deployment/)
+
+### 3. Asset Management
+
+Screenshots demonstrating the Parago asset management platform and the visibility of successfully registered devices.
+
+[View Asset Management Evidence](evidence/03-asset-management/)
+
+### 4. Project Communication
+
+Redacted screenshots demonstrating the original management request, project communication and confirmation of task completion.
+
+[View Project Communication Evidence](evidence/04-project-communication/)
+
+
 ## Skills Demonstrated
 
 - Active Directory administration
